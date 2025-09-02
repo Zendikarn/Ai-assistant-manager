@@ -1,0 +1,29 @@
+# ---------- Python ----------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.sqlite3
+
+# ---------- Node / JS ----------
+node_modules/
+
+# ---------- VSCode ----------
+.vscode/
+
+# ---------- OS Files ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Logs ----------
+*.log
+
+# ---------- IDE / Editor ----------
+*.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ---------- Temporary Files ----------
+*.tmp
+*.swp
